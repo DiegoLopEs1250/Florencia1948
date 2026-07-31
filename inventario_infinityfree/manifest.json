@@ -1,0 +1,24 @@
+{
+    "name": "Inventario App",
+    "short_name": "Inventario",
+    "description": "Sistema web de inventario tipo app móvil",
+    "start_url": "./index.php",
+    "display": "standalone",
+    "background_color": "#fffdf8",
+    "theme_color": "#d56fbf",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "assets/img/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "assets/img/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
